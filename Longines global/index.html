@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Longines Global Champions Tour</title>
+  <link rel="stylesheet" href="css/style.css">
+  
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QKGWEPSV4F"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-QKGWEPSV4F');
+  </script>
+</head>
+<body>
+
+ 
+  <section class="banner">
+    <div class="banner-content">
+      <h1>The Longines Global Champions Tour</h1>
+      <p class="banner-subtitle">The world's premier show jumping series</p>
+      <a href="#tracks" class="btn-gold">Discover the Tracks</a>
+    </div>
+  </section>
+
+  
+  <section id="tracks" class="tracks-section">
+    <div class="container">
+      <h2>3 of the Most Famous Tracks</h2>
+      <p class="section-intro">Explore the iconic venues that host the greatest riders in the world.</p>
+
+      <div class="cards">
+        <div class="card">
+          <div class="card-img">
+            <img src="image/miami.jpg" alt="Miami Beach track">
+          </div>
+          <div class="card-body">
+            <h3>Miami Beach</h3>
+            <p>Sun, sand, and world-class show jumping on the stunning Miami Beach shoreline.</p>
+            <a href="https://www.gcglobalchampions.com/en-us/schedule/2023-1/miami-beach/location" class="btn-blue" target="_blank">Discover Miami</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img">
+            <img src="image/mexico.jpg" alt="Mexico City track">
+          </div>
+          <div class="card-body">
+            <h3>Mexico City</h3>
+            <p>An electrifying atmosphere in the heart of one of the world's greatest capitals.</p>
+            <a href="https://www.gcglobalchampions.com/en-us/schedule/2023-1/mexico-city/location" class="btn-blue" target="_blank">Discover Mexico</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img">
+            <img src="image/paris.jpg" alt="Paris track">
+          </div>
+          <div class="card-body">
+            <h3>Paris</h3>
+            <p>Elegance meets excellence at the iconic Champ de Mars, with the Eiffel Tower as a backdrop.</p>
+            <a href="https://www.gcglobalchampions.com/en-us/schedule/2023-1/paris" class="btn-blue" target="_blank">Discover Paris</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="vote" class="vote-section">
+    <div class="container">
+      <h2>Which Race Do You Prefer?</h2>
+      <p class="section-intro">Pick your favorite track and let us know!</p>
+
+      <form class="vote-form" id="voteForm">
+        <label class="vote-option">
+          <input type="radio" name="race" value="Miami Beach" required>
+          <span class="vote-card">
+            <img src="image/miami.jpg" alt="Miami Beach">
+            <span class="vote-label">Miami Beach</span>
+          </span>
+        </label>
+
+        <label class="vote-option">
+          <input type="radio" name="race" value="Mexico City">
+          <span class="vote-card">
+            <img src="image/mexico.jpg" alt="Mexico City">
+            <span class="vote-label">Mexico City</span>
+          </span>
+        </label>
+
+        <label class="vote-option">
+          <input type="radio" name="race" value="Paris">
+          <span class="vote-card">
+            <img src="image/paris.jpg" alt="Paris">
+            <span class="vote-label">Paris</span>
+          </span>
+        </label>
+
+        <button type="submit" class="btn-gold btn-submit">Submit My Vote</button>
+      </form>
+
+      <div class="vote-confirmation" id="voteConfirmation" hidden>
+        <p>Thanks for voting! You picked <strong id="votePick"></strong>.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Longines Global Champions Tour. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('voteForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      var picked = document.querySelector('input[name="race"]:checked').value;
+      document.getElementById('votePick').textContent = picked;
+      document.getElementById('voteForm').hidden = true;
+      document.getElementById('voteConfirmation').hidden = false;
+    });
+  </script>
+</body>
+</html>
